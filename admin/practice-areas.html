@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Practice Areas | LEXORA</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+    <main class="dashboard-container">
+
+        <header class="dashboard-header">
+
+            <div class="brand-logo">LEXORA<span>.</span></div>
+
+            <a href="./dashboard.html" class="back-button">
+                Back to Dashboard
+            </a>
+
+        </header>
+
+        <section class="editor-heading">
+
+            <span class="eyebrow">CONTENT MANAGEMENT</span>
+
+            <h1>Manage Practice Areas</h1>
+
+            <p>Add factual information about areas of legal practice.</p>
+
+        </section>
+
+        <form id="practiceForm" class="profile-form">
+
+            <div class="form-group">
+                <label for="practiceAreas">Practice Areas</label>
+                <textarea
+                    id="practiceAreas"
+                    rows="12"
+                    placeholder="Enter one practice area per line..."
+                ></textarea>
+            </div>
+
+            <div class="editor-notice">
+                Save your changes as a private draft. Information must be verified
+                and reviewed before it can be published.
+            </div>
+
+            <div class="editor-actions">
+
+                <button type="submit" id="savePracticeDraft" class="login-button">
+                    Save as Draft
+                </button>
+
+                <button
+                    type="button"
+                    id="submitPracticeForReview"
+                    class="login-button"
+                >
+                    Submit for Review
+                </button>
+
+                <a href="./dashboard.html" class="back-button">
+                    Cancel
+                </a>
+
+            </div>
+
+            <p id="practiceMessage" class="login-message"></p>
+
+        </form>
+
+    </main>
+
+    <script type="module" src="../js/practice-areas.js"></script>
+
+</body>
+</html>

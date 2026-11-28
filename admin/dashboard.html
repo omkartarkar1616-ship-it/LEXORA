@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | LEXORA</title>
+
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+
+    <main class="dashboard-container">
+
+        <header class="dashboard-header">
+            <div class="brand-logo">LEXORA<span>.</span></div>
+
+            <button id="logoutButton" class="login-button">
+                Sign Out
+            </button>
+        </header>
+
+        <section class="dashboard-welcome">
+            <span class="eyebrow">ADMINISTRATION</span>
+
+            <h1>Welcome to LEXORA</h1>
+
+            <p id="adminName">Loading administrator details...</p>
+        </section>
+
+        <section class="dashboard-cards">
+
+            <div class="dashboard-card">
+                <h2>Advocate Profile</h2>
+                <p>Manage professional identity, qualifications and verified information.</p>
+                <a href="./profile.html" class="dashboard-action">Manage Profile →</a>
+            </div>
+
+           <div class="dashboard-card">
+            <h2>Practice Areas</h2>
+            <p>Manage and review areas of legal practice.</p>
+            <a href="./practice-areas.html" class="dashboard-action">Manage Practice Areas →</a>
+            </div>
+
+            <div class="dashboard-card">
+                <h2>Website Content</h2>
+                <p>Manage homepage information, welcome messages and website notices.</p>
+                <a href="./website-content.html" class="dashboard-action">Manage Website Content →</a>
+            </div>
+
+            <div class="dashboard-card">
+                <h2>Content Review</h2>
+                <p>Review submitted website content before approval.</p>
+                <a href="./content-review.html" class="dashboard-action">
+                    Review Content →
+                </a>
+            </div>
+
+            <article class="dashboard-card">
+                <h2>Admin User Management</h2>
+                <p>View administrator accounts and manage their assigned roles and permissions.</p>
+                <a href="./admin-users.html" class="dashboard-action">
+                    Manage Admins →
+                </a>
+            </article>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="../js/dashboard.js"></script>
+
+</body>
+</html>

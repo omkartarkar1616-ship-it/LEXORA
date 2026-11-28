@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Content Review | LEXORA</title>
+
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+
+    <meta name="description"
+        content="Review and manage website content revisions.">
+
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+
+    <main class="dashboard-container">
+
+        <!-- Header -->
+        <header class="dashboard-header">
+
+            <div class="brand-logo">LEXORA</div>
+
+            <a href="./dashboard.html" class="back-button">
+                Back to Dashboard
+            </a>
+
+        </header>
+
+        <!-- Page Heading -->
+        <section class="editor-heading">
+
+            <h1>Content Review</h1>
+
+            <p>
+                Review, approve and manage website content revisions.
+            </p>
+
+        </section>
+
+        <!-- Information Notice -->
+        <div class="editor-notice">
+
+            <strong>Content Approval Workflow</strong>
+
+            <p>
+                Submitted working revisions appear in Pending Review.
+                Approval does not automatically publish content.
+                Only the Super Admin can approve, reject or publish revisions.
+            </p>
+
+        </div>
+
+        <!-- Status Message -->
+        <div
+            id="reviewMessage"
+            class="login-message"
+            role="status"
+            aria-live="polite">
+        </div>
+
+        <!-- Pending Revisions -->
+        <section class="profile-form">
+
+            <h2>Pending Review</h2>
+
+            <p>
+                Working revisions waiting for Super Admin review.
+            </p>
+
+            <div id="reviewList">
+
+                <p>Loading pending revisions...</p>
+
+            </div>
+
+        </section>
+
+        <!-- Approved Revisions -->
+        <section class="profile-form">
+
+            <h2>Approved Revisions</h2>
+
+            <p>
+                Approved revisions waiting for publication.
+            </p>
+
+            <div id="approvedList">
+
+                <p>Loading approved revisions...</p>
+
+            </div>
+
+        </section>
+
+        <!-- Revision Details -->
+        <section class="profile-form">
+
+            <h2>Working Revision Details</h2>
+
+            <p>
+                Select a revision to inspect its content and workflow information.
+            </p>
+
+            <div id="revisionHistory">
+
+                <p>
+                    Select a working revision to view its details.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="../js/content-review.js"></script>
+
+</body>
+
+</html>

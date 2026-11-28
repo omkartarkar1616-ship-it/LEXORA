@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Advocate Profile | LEXORA</title>
+
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+
+    <main class="dashboard-container">
+
+        <header class="dashboard-header">
+
+            <div class="brand-logo">LEXORA<span>.</span></div>
+
+            <a href="./dashboard.html" class="back-button">
+                Back to Dashboard
+            </a>
+
+        </header>
+
+        <section class="editor-heading">
+
+            <span class="eyebrow">CONTENT MANAGEMENT</span>
+
+            <h1>Advocate Profile</h1>
+
+            <p>Manage professional identity and verified information.</p>
+
+        </section>
+
+        <form id="profileForm" class="profile-form">
+
+            <h2>Basic Information</h2>
+
+            <div class="editor-grid">
+
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" maxlength="150"
+                        placeholder="Enter advocate's full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="professionalTitle">Professional Title</label>
+                    <input type="text" id="professionalTitle"
+                        placeholder="Advocate">
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="biography">Professional Biography</label>
+                <textarea id="biography" rows="6"
+                    placeholder="Enter a factual professional biography..."></textarea>
+            </div>
+
+            <h2>Professional Credentials</h2>
+
+            <div class="editor-grid">
+
+                <div class="form-group">
+                    <label for="enrolmentNumber">Bar Council Enrolment Number</label>
+                    <input type="text" id="enrolmentNumber"
+                        placeholder="Enter verified enrolment number">
+                </div>
+
+                <div class="form-group">
+                    <label for="enrolmentDate">Enrolment Date</label>
+                    <input type="date" id="enrolmentDate">
+                </div>
+
+                <div class="form-group">
+                    <label for="stateBarCouncil">State Bar Council</label>
+                    <input type="text" id="stateBarCouncil"
+                        placeholder="Enter State Bar Council">
+                </div>
+
+                <div class="form-group">
+                    <label for="qualifications">Academic Qualifications</label>
+                    <input type="text" id="qualifications"
+                        placeholder="Enter verified qualifications">
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="barAssociation">Bar Association Membership</label>
+                <input type="text" id="barAssociation"
+                    placeholder="Enter membership details, if applicable">
+            </div>
+
+            <h2>Professional Contact Information</h2>
+
+            <div class="editor-grid">
+
+                <div class="form-group">
+                    <label for="chamberAddress">Chamber Address</label>
+                    <textarea id="chamberAddress" rows="3"
+                        placeholder="Enter verified chamber address"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="officialEmail">Professional Email</label>
+                    <input type="email" id="officialEmail"
+                        placeholder="Enter professional email">
+                </div>
+
+                <div class="form-group">
+                    <label for="phoneNumber">Professional Phone Number</label>
+                    <input type="tel" id="phoneNumber"
+                        placeholder="Enter verified phone number">
+                </div>
+
+            </div>
+
+            <div class="editor-notice">
+                <strong>Publication notice:</strong>
+                Saving creates a draft. Information must be verified
+                and reviewed before it can be published.
+            </div>
+
+            <div class="editor-actions">
+
+                <button type="submit" class="login-button" id="saveDraft">
+                    Save as Draft
+                </button>
+
+                <button type="button" id="submitProfileForReview" class="login-button">
+                    Submit for Review →
+                </button>
+
+                <a href="./dashboard.html" class="back-button">
+                    Cancel
+                </a>
+
+            </div>
+
+            <p id="profileMessage" class="login-message"></p>
+
+        </form>
+
+    </main>
+
+    <script type="module" src="../js/profile.js"></script>
+
+</body>
+</html>

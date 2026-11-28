@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin User Management | LEXORA</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+<main class="dashboard-container">
+
+    <header class="dashboard-header">
+        <div class="brand-logo">LEXORA</div>
+        <a href="./dashboard.html" class="back-button">
+            Back to Dashboard
+        </a>
+    </header>
+
+    <section class="editor-heading">
+        <h1>Admin User Management</h1>
+        <p>View and manage administrator accounts.</p>
+    </section>
+
+    <div class="editor-notice">
+        Only the Super Admin can manage administrator roles.
+    </div>
+
+    <section class="profile-form">
+        <h2>Registered Administrators</h2>
+
+        <div id="adminUsersList">
+            <p>Loading administrator accounts...</p>
+        </div>
+
+        <p id="adminUsersMessage"></p>
+    </section>
+
+</main>
+
+<script type="module" src="../js/admin-users.js"></script>
+
+</body>
+</html>

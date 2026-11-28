@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Website Content | LEXORA</title>
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+
+    <main class="dashboard-container">
+
+        <header class="dashboard-header">
+            <div class="brand-logo">LEXORA</div>
+            <a href="./dashboard.html" class="back-button">Back to Dashboard</a>
+        </header>
+
+        <section class="editor-heading">
+            <h1>Manage Website Content</h1>
+            <p>Manage general informational content for your website.</p>
+        </section>
+
+        <form id="websiteContentForm" class="profile-form">
+
+            <div class="form-group">
+                <label for="homeIntroduction">Homepage Introduction</label>
+                <textarea id="homeIntroduction" rows="5"
+                    placeholder="Enter homepage introduction"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="welcomeMessage">Welcome Message</label>
+                <textarea id="welcomeMessage" rows="4"
+                    placeholder="Enter welcome message"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="websiteInformation">Website Information</label>
+                <textarea id="websiteInformation" rows="5"
+                    placeholder="Enter website information"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="professionalNotice">Professional Notice</label>
+                <textarea id="professionalNotice" rows="4"
+                    placeholder="Enter factual professional notice"></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="privacyNotice">Privacy Notice</label>
+                <textarea id="privacyNotice" rows="8"
+                    placeholder="Enter privacy notice information"></textarea>
+            </div>
+
+            <div class="editor-notice">
+                All changes are saved as private working drafts.
+                Nothing is published automatically.
+            </div>
+
+            <div class="editor-actions">
+                <button type="submit" class="login-button" id="saveWebsiteDraft">
+                    Save as Draft
+                </button>
+
+                <button type="button" class="login-button" id="submitWebsiteForReview">
+                    Submit for Review
+                </button>
+            </div>
+
+            <p id="websiteContentMessage"></p>
+
+        </form>
+
+    </main>
+
+    <script type="module" src="../js/website-content.js"></script>
+
+</body>
+</html>

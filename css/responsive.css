@@ -1,0 +1,166 @@
+/* ==============================
+   LEXORA - RESPONSIVE DESIGN
+================================ */
+
+/* Tablets */
+
+@media (max-width: 900px) {
+
+    .site-header {
+        padding: 18px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .hero-section {
+        min-height: 550px;
+        padding: 80px 6%;
+    }
+
+    .introduction-section,
+    .practice-section,
+    .contact-section {
+        padding: 75px 6%;
+    }
+}
+
+/* Mobile Phones */
+
+@media (max-width: 600px) {
+
+    .site-header {
+        padding: 18px 5%;
+    }
+
+    .navbar {
+        gap: 18px;
+    }
+
+    .brand-logo img {
+        width: 190px;
+    }
+
+    .nav-links {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 14px 20px;
+        text-align: center;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+        padding: 5px 0;
+    }
+
+    .hero-section {
+        min-height: 520px;
+        padding: 75px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 43px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .hero-subtitle {
+        font-size: 13px;
+    }
+
+    .primary-button {
+        padding: 13px 20px;
+        font-size: 12px;
+    }
+
+    .introduction-section,
+    .practice-section,
+    .contact-section {
+        padding: 65px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 31px;
+    }
+
+    .introduction-section > p,
+    .practice-section > p,
+    .contact-section > p {
+        font-size: 13px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .site-footer {
+        padding: 45px 7% 20px;
+    }
+}
+
+/* Mobile Profile Details */
+
+@media (max-width: 600px) {
+
+    .profile-detail {
+        width: 100%;
+        max-width: 100%;
+        padding: 18px 15px;
+        margin: 15px auto;
+        text-align: left;
+        overflow-wrap: anywhere;
+    }
+
+    .profile-detail h3 {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .profile-detail p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+}
+
+/* Mobile Button and Link Improvements */
+
+@media (max-width: 600px) {
+
+    .primary-button {
+        min-height: 46px;
+        padding: 14px 22px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .text-link {
+        display: inline-block;
+        padding: 10px 5px;
+        font-size: 14px;
+    }
+
+    .nav-links a {
+        min-height: 40px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+}
