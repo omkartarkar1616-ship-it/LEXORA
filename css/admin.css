@@ -71,8 +71,8 @@ body {
 .brand-logo img,
 .mobile-logo img {
     display: block;
-    width: 360px;
-    height: 104px;
+    width: 400px;
+    height: 116px;
     object-fit: contain;
     max-width: 100%;
 }
@@ -356,8 +356,9 @@ body {
 }
 
 .dashboard-header .brand-logo img {
-    width: 260px;
-    height: 75px;
+    width: 390px;
+    height: 113px;
+    object-fit: contain;
 }
 
 .dashboard-header .brand-logo span {
