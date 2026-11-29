@@ -53,8 +53,9 @@ body {
 
 .brand-logo img {
     display: block;
-    width: 240px;
-    height: auto;
+    width: 260px;
+    height: 75px;
+    object-fit: contain;
     max-width: 100%;
 }
 
@@ -245,8 +246,9 @@ body {
 .footer-brand img {
     display: block;
     width: 210px;
+    height: 74px;
+    object-fit: contain;
     max-width: 100%;
-    height: auto;
     margin: 0 auto;
 }
 
