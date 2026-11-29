@@ -68,6 +68,14 @@ body {
     letter-spacing: 3px;
 }
 
+.brand-logo img,
+.mobile-logo img {
+    display: block;
+    width: 320px;
+    max-width: 100%;
+    height: auto;
+}
+
 .brand-logo span,
 .mobile-logo span {
     color: #B99A62;
@@ -339,6 +347,10 @@ body {
     font-size: 32px;
     color: #142B45;
     letter-spacing: 2px;
+}
+
+.dashboard-header .brand-logo img {
+    width: 210px;
 }
 
 .dashboard-header .brand-logo span {
