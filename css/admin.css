@@ -237,18 +237,35 @@ body {
 /* MESSAGES AND FOOTER */
 
 .login-message {
-    min-height: 20px;
-    margin-top: 15px;
-    font-size: 13px;
-    line-height: 1.5;
+    margin-top: 16px;
+    padding: 14px 16px;
+    border: 1px solid #D7E0E8;
+    border-left: 4px solid #54708B;
+    border-radius: 8px;
+    background: #F3F6F9;
+    color: #293A4A;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+.login-message:empty {
+    display: none;
 }
 
 .login-message.error {
-    color: #B42318;
+    border-color: #F1C7C3;
+    border-left-color: #B42318;
+    background: #FDF1F0;
+    color: #8F1D14;
 }
 
 .login-message.success {
-    color: #16803C;
+    border-color: #B7DEC5;
+    border-left-color: #16803C;
+    background: #EDF8F0;
+    color: #126332;
 }
 
 .security-note {
@@ -768,6 +785,63 @@ body {
     font-weight: 700;
 }
 
+.enquiry-status-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.enquiry-status-select {
+    min-width: 160px;
+    min-height: 44px;
+    padding: 0 12px;
+    border: 1px solid #D7D1C4;
+    border-radius: 6px;
+    background: #FFFFFF;
+    color: #142B45;
+    font: 600 14px 'Inter', sans-serif;
+    cursor: pointer;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.enquiry-status-select:focus-visible {
+    outline: none;
+    border-color: #B99A62;
+    box-shadow: 0 0 0 3px rgba(185, 154, 98, 0.2);
+}
+
+.enquiry-status-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    margin: 0;
+    padding: 0 20px;
+    border: 1px solid #142B45;
+    border-radius: 6px;
+    background: #142B45;
+    color: #FFFFFF;
+    font: 600 14px 'Inter', sans-serif;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.enquiry-status-button:hover:not(:disabled) {
+    border-color: #203D5D;
+    background: #203D5D;
+}
+
+.enquiry-status-button:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(185, 154, 98, 0.3);
+}
+
+.enquiry-status-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
 .revision-meta-grid,
 .revision-content-grid {
     display: grid;
@@ -878,5 +952,15 @@ body {
 
     .revision-details-title {
         font-size: 22px;
+    }
+
+    .enquiry-status-controls {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .enquiry-status-select,
+    .enquiry-status-button {
+        width: 100%;
     }
 }

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Visitor Enquiries | LEXORA</title>
+
+    <link rel="icon" type="image/png" href="../assets/icons/lexora-logo-favicon.png">
+
+    <meta name="description"
+        content="View and manage visitor enquiries submitted through the LEXORA website.">
+
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+
+<main class="dashboard-container">
+
+    <!-- Header -->
+    <header class="dashboard-header">
+
+        <div class="brand-logo">
+            <img src="../assets/icons/lexora-admin-logo.png"
+                alt="LEXORA - Advocate Rupali Mane">
+        </div>
+
+        <a href="./dashboard.html" class="back-button">
+            Back to Dashboard
+        </a>
+
+    </header>
+
+    <!-- Page Heading -->
+    <section class="editor-heading">
+
+        <h1>Visitor Enquiries</h1>
+
+        <p>
+            View and manage enquiries submitted by visitors through the public website.
+        </p>
+
+    </section>
+
+    <!-- Information Notice -->
+    <div class="editor-notice">
+
+        <strong>Enquiry Management</strong>
+
+        <p>
+            All visitor enquiries are stored in the Supabase database.
+            Only the Super Admin can view enquiries and update their status.
+            Responses must be handled separately through email or phone.
+        </p>
+
+    </div>
+
+    <!-- Status Message -->
+    <div
+        id="enquiryMessage"
+        class="login-message"
+        role="status"
+        aria-live="polite"></div>
+
+    <!-- Enquiry List -->
+    <section class="profile-form">
+
+        <h2>All Enquiries</h2>
+
+        <p>
+            Review visitor details, messages and submission dates.
+        </p>
+
+        <div id="enquiryList">
+
+            <p>Loading visitor enquiries...</p>
+
+        </div>
+
+    </section>
+
+    <!-- Enquiry Details -->
+    <section class="profile-form">
+
+        <h2>Enquiry Details</h2>
+
+        <p>
+            Select an enquiry to view its complete details and update its status.
+        </p>
+
+        <div id="enquiryDetails">
+
+            <p>
+                Select an enquiry to view its details.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+<script type="module" src="../js/admin-enquiries.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,245 @@
+/* =====================================
+   LEXORA ENQUIRY CHATBOX
+===================================== */
+
+.chat-widget {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Floating Chat Button */
+
+.chat-toggle {
+    display: grid;
+    place-items: center;
+    width: 60px;
+    height: 60px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #172554;
+    color: #ffffff;
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+    transition: 0.3s ease;
+}
+
+.chat-toggle-icon {
+    display: block;
+    width: 30px;
+    height: 30px;
+}
+
+.chat-toggle-close {
+    display: none;
+}
+
+.chat-toggle[aria-expanded="true"] .chat-toggle-open {
+    display: none;
+}
+
+.chat-toggle[aria-expanded="true"] .chat-toggle-close {
+    display: block;
+}
+
+.chat-toggle:hover {
+    background: #b08d57;
+    transform: translateY(-3px);
+}
+
+.chat-toggle:focus-visible {
+    outline: 3px solid #b08d57;
+    outline-offset: 3px;
+}
+
+/* Chat Window */
+
+.chat-window {
+    display: none;
+    position: absolute;
+    bottom: 75px;
+    right: 0;
+    width: 340px;
+    max-width: calc(100vw - 40px);
+    background: #ffffff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.2);
+    border: 1px solid #e5e7eb;
+}
+
+.chat-window.active {
+    display: block;
+}
+
+/* Chat Header */
+
+.chat-header {
+    background: #172554;
+    color: #ffffff;
+    padding: 18px;
+}
+
+.chat-header h3 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.chat-header p {
+    margin: 6px 0 0;
+    font-size: 12px;
+    color: #e5e7eb;
+}
+
+/* Chat Body */
+
+.chat-body {
+    padding: 18px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.chat-welcome {
+    background: #f8f5ef;
+    border-left: 3px solid #b08d57;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* Form */
+
+.chat-form {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.chat-form input:not([type="checkbox"]):not([name="website"]),
+.chat-form textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 13px;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.chat-form input:not([type="checkbox"]):not([name="website"]):focus,
+.chat-form textarea:focus {
+    border-color: #b08d57;
+}
+
+.chat-privacy-notice {
+    margin: 12px 0;
+    padding: 12px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    background: #f5f7fb;
+    color: #374151;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.chat-privacy-notice p {
+    margin: 0 0 8px;
+}
+
+.chat-privacy-notice label {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.chat-privacy-notice input[type="checkbox"] {
+    flex: 0 0 16px;
+    width: 16px;
+    height: 16px;
+    margin: 2px 0 0;
+    accent-color: #172554;
+    cursor: pointer;
+}
+
+.chat-form textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+.chat-submit {
+    background: #172554;
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.chat-submit:hover {
+    background: #b08d57;
+}
+
+.chat-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Status Message */
+
+.chat-status {
+    margin-top: 12px;
+    padding: 12px 14px;
+    border: 1px solid #D7E0E8;
+    border-left: 3px solid #54708B;
+    border-radius: 6px;
+    background: #F3F6F9;
+    color: #293A4A;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.chat-status:empty {
+    display: none;
+}
+
+.chat-status.success {
+    border-color: #B7DEC5;
+    border-left-color: #15803d;
+    background: #EDF8F0;
+    color: #126332;
+}
+
+.chat-status.error {
+    border-color: #F1C7C3;
+    border-left-color: #dc2626;
+    background: #FDF1F0;
+    color: #8F1D14;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 480px) {
+    .chat-widget {
+        right: 15px;
+        bottom: 15px;
+    }
+
+    .chat-window {
+        width: calc(100vw - 30px);
+        right: -5px;
+        bottom: 70px;
+    }
+}
