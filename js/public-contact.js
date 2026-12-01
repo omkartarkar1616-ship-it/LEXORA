@@ -3,13 +3,11 @@ import { supabase } from './database.js';
 const contactContainer = document.getElementById('publicContact');
 
 async function loadPublicContact() {
-
     if (!contactContainer) return;
 
     contactContainer.textContent = 'Loading contact information...';
 
     try {
-
         const { data, error } = await supabase
             .from('site_content')
             .select('content')
@@ -28,17 +26,16 @@ async function loadPublicContact() {
         const profile = data.content || {};
 
         const contactDetails = [
-            ['Chamber Address', profile.chamberAddress],
-            ['Official Email', profile.officialEmail],
-            ['Phone Number', profile.phoneNumber]
+            ['Chamber Address', profile.chamberAddress, 'text'],
+            ['Official Email', profile.officialEmail, 'email'],
+            ['Phone Number', profile.phoneNumber, 'phone']
         ];
 
         contactContainer.replaceChildren();
 
         let hasDetails = false;
 
-        contactDetails.forEach(([label, value]) => {
-
+        contactDetails.forEach(([label, value, type]) => {
             if (!value || !value.trim()) return;
 
             hasDetails = true;
@@ -50,27 +47,38 @@ async function loadPublicContact() {
             heading.textContent = label;
 
             const paragraph = document.createElement('p');
-            paragraph.textContent = value;
+
+            if (type === 'email') {
+                const emailLink = document.createElement('a');
+                emailLink.href = `mailto:${value.trim()}`;
+                emailLink.textContent = value.trim();
+                paragraph.appendChild(emailLink);
+            } else if (type === 'phone') {
+                const phoneLink = document.createElement('a');
+                const phoneNumber = value.trim();
+
+                phoneLink.href = `tel:${phoneNumber.replace(/[^\d+]/g, '')}`;
+                phoneLink.textContent = phoneNumber;
+
+                paragraph.appendChild(phoneLink);
+            } else {
+                paragraph.textContent = value;
+            }
 
             item.append(heading, paragraph);
             contactContainer.appendChild(item);
-
         });
 
         if (!hasDetails) {
             contactContainer.textContent =
                 'Professional contact information is currently unavailable.';
         }
-
     } catch (error) {
-
         console.error('Public contact loading error:', error);
 
         contactContainer.textContent =
             'Unable to load contact information at this time.';
-
     }
-
 }
 
 loadPublicContact();
